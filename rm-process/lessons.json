@@ -1,0 +1,494 @@
+{
+  "name": "Ресторанный менеджмент · PG26SR",
+  "term": "9 ноября — 17 декабря 2026",
+  "source": "https://swissam-rm-schedule.staroverov.chatgpt.site/",
+  "asOf": "2026-12-03",
+  "lessons": [
+    {
+      "id": "CMD1",
+      "day": "9",
+      "month": "ноября",
+      "weekday": "Понедельник",
+      "module": "Концепция меню · 1 из 3",
+      "title": "Концепция ресторана. Первые шаги открытия собственного проекта.",
+      "teacher": "Юлия Шулепова",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Концепция ресторана. Первые шаги открытия собственного проекта.",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD1.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Концепция ресторана. Первые шаги открытия собственного проекта.",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD1.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Концепция ресторана. Первые шаги открытия собственного проекта.",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD1.artifacts"
+        }
+      }
+    },
+    {
+      "id": "OAR1",
+      "day": "11",
+      "month": "ноября",
+      "weekday": "Среда",
+      "module": "Операционный менеджмент · 1 из 6",
+      "title": "Что такое операционный менеджмент…",
+      "teacher": "Екатерина Погожева",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Что такое операционный менеджмент…",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR1.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Что такое операционный менеджмент…",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR1.materials"
+        },
+        "artifacts": {
+          "state": "green",
+          "sourceText": "Артефакты · Форма есть · Что такое операционный менеджмент…",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR1.artifacts"
+        }
+      }
+    },
+    {
+      "id": "BMT1",
+      "day": "12",
+      "month": "ноября",
+      "weekday": "Четверг",
+      "module": "Бар менеджмент · 1 из 3",
+      "title": "Организация барного пространства: эргономика, оборудование, посуда, инвентарь",
+      "teacher": "Александр Некрасов",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Организация барного пространства: эргономика, оборудование, посуда, инвентарь",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT1.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Организация барного пространства: эргономика, оборудование, посуда, инвентарь",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT1.materials"
+        },
+        "artifacts": {
+          "state": "red",
+          "sourceText": "Артефакты · Не найдено · Организация барного пространства: эргономика, оборудование, посуда, инвентарь",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT1.artifacts"
+        }
+      }
+    },
+    {
+      "id": "CMD2",
+      "day": "16",
+      "month": "ноября",
+      "weekday": "Понедельник",
+      "module": "Концепция меню · 2 из 3",
+      "title": "Построение и реализация меню.",
+      "teacher": "Юлия Шулепова",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Построение и реализация меню.",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD2.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Построение и реализация меню.",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD2.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Построение и реализация меню.",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD2.artifacts"
+        }
+      }
+    },
+    {
+      "id": "OAR2",
+      "day": "18",
+      "month": "ноября",
+      "weekday": "Среда",
+      "module": "Операционный менеджмент · 2 из 6",
+      "title": "Сервис-дизайн: Service Blueprint и стандарты сервиса",
+      "teacher": "Екатерина Погожева",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Сервис-дизайн: Service Blueprint и стандарты сервиса",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR2.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Сервис-дизайн: Service Blueprint и стандарты сервиса",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR2.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Сервис-дизайн: Service Blueprint и стандарты сервиса",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR2.artifacts"
+        }
+      }
+    },
+    {
+      "id": "BMT2",
+      "day": "19",
+      "month": "ноября",
+      "weekday": "Четверг",
+      "module": "Бар менеджмент · 2 из 3",
+      "title": "Принципы составления карты напитков",
+      "teacher": "Александр Некрасов",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Принципы составления карты напитков",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT2.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Принципы составления карты напитков",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT2.materials"
+        },
+        "artifacts": {
+          "state": "red",
+          "sourceText": "Артефакты · Не найдено · Принципы составления карты напитков",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT2.artifacts"
+        }
+      }
+    },
+    {
+      "id": "CMD3",
+      "day": "23",
+      "month": "ноября",
+      "weekday": "Понедельник",
+      "module": "Концепция меню · 3 из 3",
+      "title": "Подтверждение концепции меню",
+      "teacher": "Юлия Шулепова",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Подтверждение концепции меню",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD3.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Подтверждение концепции меню",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD3.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Подтверждение концепции меню",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=CMD3.artifacts"
+        }
+      }
+    },
+    {
+      "id": "OAR3",
+      "day": "25",
+      "month": "ноября",
+      "weekday": "Среда",
+      "module": "Операционный менеджмент · 3 из 6",
+      "title": "Бэк: производство и качество продукта",
+      "teacher": "Екатерина Погожева",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Бэк: производство и качество продукта",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR3.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Бэк: производство и качество продукта",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR3.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Бэк: производство и качество продукта",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR3.artifacts"
+        }
+      }
+    },
+    {
+      "id": "BMT3",
+      "day": "26",
+      "month": "ноября",
+      "weekday": "Четверг",
+      "module": "Бар менеджмент · 3 из 3",
+      "title": "Управление качеством и работа с товаром в баре",
+      "teacher": "Александр Некрасов",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Управление качеством и работа с товаром в баре",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT3.teacher"
+        },
+        "materials": {
+          "state": "red",
+          "sourceText": "Материалы · Не найдено · Управление качеством и работа с товаром в баре",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT3.materials"
+        },
+        "artifacts": {
+          "state": "red",
+          "sourceText": "Артефакты · Не найдено · Управление качеством и работа с товаром в баре",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=BMT3.artifacts"
+        }
+      }
+    },
+    {
+      "id": "LAW1",
+      "day": "30",
+      "month": "ноября",
+      "weekday": "Понедельник",
+      "module": "Нормативно-правовое регулирование · 1 из 3",
+      "title": "Создание бизнеса и налоги",
+      "teacher": "Екатерина Семенец",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Создание бизнеса и налоги",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW1.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Создание бизнеса и налоги",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW1.materials"
+        },
+        "artifacts": {
+          "state": "red",
+          "sourceText": "Артефакты · Не найдено · Создание бизнеса и налоги",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW1.artifacts"
+        }
+      }
+    },
+    {
+      "id": "OAR4",
+      "day": "2",
+      "month": "декабря",
+      "weekday": "Среда",
+      "module": "Операционный менеджмент · 4 из 6",
+      "title": "Финансы: управление показателями и прибыльностью",
+      "teacher": "Екатерина Погожева",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Финансы: управление показателями и прибыльностью",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR4.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Финансы: управление показателями и прибыльностью",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR4.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Финансы: управление показателями и прибыльностью",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR4.artifacts"
+        }
+      }
+    },
+    {
+      "id": "KMT1",
+      "day": "3",
+      "month": "декабря",
+      "weekday": "Четверг",
+      "module": "Сегодня\nКитчен менеджмент · 1 из 3",
+      "title": "ХАССП и безопасность пищевой продукции",
+      "teacher": "Михаил Трухин",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · ХАССП и безопасность пищевой продукции",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT1.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · ХАССП и безопасность пищевой продукции",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT1.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · ХАССП и безопасность пищевой продукции",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT1.artifacts"
+        }
+      }
+    },
+    {
+      "id": "LAW2",
+      "day": "7",
+      "month": "декабря",
+      "weekday": "Понедельник",
+      "module": "Нормативно-правовое регулирование · 2 из 3",
+      "title": "Трудовое право и договоры с контрагентами",
+      "teacher": "Екатерина Семенец",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Трудовое право и договоры с контрагентами",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW2.teacher"
+        },
+        "materials": {
+          "state": "red",
+          "sourceText": "Материалы · Не найдено · Трудовое право и договоры с контрагентами",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW2.materials"
+        },
+        "artifacts": {
+          "state": "red",
+          "sourceText": "Артефакты · Не найдено · Трудовое право и договоры с контрагентами",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW2.artifacts"
+        }
+      }
+    },
+    {
+      "id": "OAR5",
+      "day": "9",
+      "month": "декабря",
+      "weekday": "Среда",
+      "module": "Операционный менеджмент · 5 из 6",
+      "title": "Люди: как на них влияет система",
+      "teacher": "Екатерина Погожева",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Люди: как на них влияет система",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR5.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Люди: как на них влияет система",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR5.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Люди: как на них влияет система",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR5.artifacts"
+        }
+      }
+    },
+    {
+      "id": "KMT2",
+      "day": "10",
+      "month": "декабря",
+      "weekday": "Четверг",
+      "module": "Китчен менеджмент · 2 из 3",
+      "title": "Организация пространства кухни и поточность",
+      "teacher": "Михаил Трухин",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Организация пространства кухни и поточность",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT2.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Организация пространства кухни и поточность",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT2.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Организация пространства кухни и поточность",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT2.artifacts"
+        }
+      }
+    },
+    {
+      "id": "LAW3",
+      "day": "14",
+      "month": "декабря",
+      "weekday": "Понедельник",
+      "module": "Нормативно-правовое регулирование · 3 из 3",
+      "title": "Разрешительная документация, продажа алкоголя и проверки",
+      "teacher": "Екатерина Семенец",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Разрешительная документация, продажа алкоголя и проверки",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW3.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Разрешительная документация, продажа алкоголя и проверки",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW3.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Разрешительная документация, продажа алкоголя и проверки",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=LAW3.artifacts"
+        }
+      }
+    },
+    {
+      "id": "OAR6",
+      "day": "16",
+      "month": "декабря",
+      "weekday": "Среда",
+      "module": "Операционный менеджмент · 6 из 6",
+      "title": "Системное управление: роль операционного менеджера",
+      "teacher": "Екатерина Погожева",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Системное управление: роль операционного менеджера",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR6.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Системное управление: роль операционного менеджера",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR6.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Системное управление: роль операционного менеджера",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=OAR6.artifacts"
+        }
+      }
+    },
+    {
+      "id": "KMT3",
+      "day": "17",
+      "month": "декабря",
+      "weekday": "Четверг",
+      "module": "Китчен менеджмент · 3 из 3",
+      "title": "Экономика кухни",
+      "teacher": "Михаил Трухин",
+      "time": "18:00–21:00",
+      "statuses": {
+        "teacher": {
+          "state": "yellow",
+          "sourceText": "Преподаватель · Уточнить · Экономика кухни",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT3.teacher"
+        },
+        "materials": {
+          "state": "yellow",
+          "sourceText": "Материалы · Есть файлы · Экономика кухни",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT3.materials"
+        },
+        "artifacts": {
+          "state": "yellow",
+          "sourceText": "Артефакты · Есть файлы · Экономика кухни",
+          "link": "https://swissam-rm-schedule.staroverov.chatgpt.site/?open=KMT3.artifacts"
+        }
+      }
+    }
+  ]
+}
